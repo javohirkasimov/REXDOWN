@@ -1,0 +1,61 @@
+REXDOWN LICENSE AGREEMENT
+Software version: 1.0.0
+KAS SOFT DEVELOP © 2026
+All rights reserved.
+
+1. General
+This license agreement governs the installation, use and distribution of the
+REXDOWN software, developed by KAS SOFT DEVELOP. By installing or using the
+program after accepting this agreement, the user confirms acceptance of its
+terms. If the user does not agree, they must not install or use the program.
+
+2. Terms of use
+REXDOWN is provided free of charge for personal, non-commercial use only.
+The user is granted a limited, non-exclusive right to install and use the
+program on devices they own or lawfully control. This right of use does not
+transfer any copyright or exclusive rights in the software. Commercial,
+business or professional use requires prior written permission from the
+rights holder.
+
+3. Copyright
+REXDOWN is closed-source software. Rights to the original source code,
+interface design, brand name, logo, graphical assets and other authored
+materials remain with the rights holder. The source code of REXDOWN's own
+components is not provided to users. All copyright, developer and ownership
+notices must remain unchanged.
+
+4. Restrictions
+Without prior written permission from the rights holder, it is forbidden to:
+- Modify, rebuild or create derivative versions of REXDOWN.
+- Decompile, reverse-engineer or attempt to recover the closed source code,
+  except where expressly permitted by applicable law.
+- Alter program resources to release third-party versions.
+- Remove, replace or hide the KAS SOFT DEVELOP name, copyright notices or
+  brand marks.
+- Present REXDOWN as one's own work.
+- Use the REXDOWN name, logo or original graphical materials in third-party
+  software products without permission.
+- Bundle the program into third-party modified builds or software packages.
+- Sell the program or charge for the right to use it.
+
+5. Distribution
+Free distribution of the original, unmodified REXDOWN installer via
+websites, forums, file catalogues, social networks and other sources is
+permitted, provided that:
+- The installer file is kept in its original, unmodified form.
+- The program name and developer information are preserved in full.
+- The distributor does not claim ownership of REXDOWN's copyright.
+- No advertising, malicious code, third-party programs or other extra
+  components are embedded into the installer.
+- Modified or rebuilt versions of REXDOWN are not distributed without
+  permission.
+Permission to distribute the original installer does not grant any right to
+modify, sell or commercially exploit the program.
+
+6. User responsibility
+The user is solely responsible for the lawfulness of their own actions when
+using REXDOWN. The program provides technical tools for downloading files,
+working with the BitTorrent protocol, network monitoring and download
+management.
+
+For the full Russian-language text of this agreement, see LICENSE_ru.txt.
